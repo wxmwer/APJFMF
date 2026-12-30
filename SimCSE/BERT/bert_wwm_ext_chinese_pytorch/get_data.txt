@@ -1,0 +1,1 @@
+Download the model files from https://huggingface.co/hfl/chinese-bert-wwm-ext
